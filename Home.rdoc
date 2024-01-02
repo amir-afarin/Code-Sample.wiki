@@ -1,4 +1,5 @@
-(({---
+(({
+---
 - name: conver ip/netmask && get CIDR
   set_fact:
         LOCAL_IP_convert: "{{ GLOBAL_SERVER_LOCAL_IP | replace (' ','/') | ipaddr('network/prefix') }} "
