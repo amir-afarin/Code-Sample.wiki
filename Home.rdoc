@@ -1,16 +1,1 @@
-(({
----
-- name: conver ip/netmask && get CIDR
-  set_fact:
-        LOCAL_IP_convert: "{{ GLOBAL_SERVER_LOCAL_IP | replace (' ','/') | ipaddr('network/prefix') }} "
-        TENNAT_NETWORK_convert: "{{ GLOBAL_USER_TENNAT_NETWORK | replace (' ','/') | ipaddr('network/prefix') }}"
-      
-
-- name: iptables snat insert
-  command: "iptables -t nat -A POSTROUTING -s {{LOCAL_IP_convert}} -d {{TENNAT_NETWORK_convert}} -j MASQUERADE"
-      
-- name: b
-  debug:
-    msg: |
-         {{LOCAL_IP_convert}}   {{TENNAT_NETWORK_convert}}  
-        }))
+AZX
